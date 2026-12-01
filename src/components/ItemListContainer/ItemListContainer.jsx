@@ -42,7 +42,7 @@ const ItemListContainer = ({ greeting }) => {
 
   return (
     <div className="item-list-container">
-      <h2>{greeting}</h2>
+      <h2>{greeting} - v2</h2>
       <ItemList products={products} />
     </div>
   )
