@@ -1,0 +1,70 @@
+.login-form {
+  box-sizing: border-box;
+  width: min(380px, calc(100% - 32px));
+  margin: 0 auto 50px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: rgb(28, 28, 28);
+  border: 1px solid rgba(0, 195, 255, 0.274);
+  border-radius: 10px;
+  box-shadow: 0 5px 20px 1px #00f2ff1d;
+}
+
+.login-form h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+}
+
+.login-form label {
+  color: rgb(216, 216, 216);
+}
+
+.login-form input {
+  min-width: 0;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border: 1px solid rgb(95, 95, 95);
+  border-radius: 5px;
+  background-color: rgb(20, 20, 20);
+  color: white;
+  font: inherit;
+}
+
+.login-form button {
+  min-height: 48px;
+  margin-top: 8px;
+  border: 1px solid rgb(15, 151, 181);
+  border-radius: 5px;
+  background-color: rgba(27, 108, 138, 0.529);
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.login-form button:hover:enabled {
+  background-color: rgb(20, 105, 130);
+}
+
+.login-form button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.login-form p {
+  margin: 8px 0 0;
+}
+
+.login-form a {
+  color: #75dceb;
+}
+
+.login-form :focus-visible {
+  outline: 2px solid #75dceb;
+  outline-offset: 3px;
+}
+
+.login-form [role="alert"] {
+  color: #ffb4b4;
+}

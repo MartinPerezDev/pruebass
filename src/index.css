@@ -1,0 +1,11 @@
+body{
+  font-family: system-ui;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: rgb(24, 24, 24);
+  color: white;
+}
+.alert-error{
+  color: red;
+}
